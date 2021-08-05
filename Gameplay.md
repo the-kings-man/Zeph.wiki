@@ -8,8 +8,11 @@ Main quest and side quests. Side quests are kind of like cash jobs, you get cool
 Combat styles from player:
 Rock/Steel mastery - Swords
 Air/Wind mastery - Bows/Arrows/Throwing
+
 ●	Lighter arrows affected by wind
+
 ●	Heavier bows and arrows not as affected by wind or shuriken kind of things
+
 ●	As skills get greater, ability to work with wind gets better - more sense of wind direction
 Growth mastery - plant attacks? farming/growing food/fuel/fibre?
 ●	Work with nature to plant seeds in ground where standing and have them knock over opponents
